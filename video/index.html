@@ -4,82 +4,90 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alexander Matkovsky · Video Editor · Portfolio</title>
-<meta name="description" content="Video editing portfolio featuring podcasts, long-form work, commercials, green-screen compositing, and social shorts.">
+<meta name="description" content="Films, 3D animation, compositing, documentary editing and social video by Alexander Matkovsky.">
 <meta property="og:title" content="Alexander Matkovsky · Video Editor">
-<meta property="og:description" content="Podcasts, long-form edits, commercials, and social shorts">
-<meta property="og:image" content="https://alexander-matkovsky.github.io/video/media/ic-reel.jpg">
+<meta property="og:description" content="Films, 3D animation, compositing, documentary editing and social video by Alexander Matkovsky.">
+<meta property="og:image" content="https://alexander-matkovsky.github.io/video/media/one-missing-line.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;800&display=swap" rel="stylesheet">
-<style>
-  :root{--bg:#0b0b0d;--card:#141418;--line:#24242b;--txt:#f2f2f4;--mute:#9a9aa6;--acc:#ff4d2e;--acc2:#ffb347}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--txt);font-family:Heebo,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
-  header{padding:72px 0 36px;position:relative;overflow:hidden}
-  header:before{content:"";position:absolute;inset:-40% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(255,77,46,.22),transparent 65%);pointer-events:none}
-  .tag{display:inline-block;font-size:13px;letter-spacing:.08em;color:var(--acc2);border:1px solid #3a2a20;border-radius:99px;padding:4px 12px;margin-bottom:18px}
-  h1{font-size:clamp(38px,6vw,68px);font-weight:800;line-height:1.05;letter-spacing:-.01em}
-  h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .lead{max-width:720px;color:#cfcfd6;font-size:19px;margin-top:18px;font-weight:300}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-  .chips b{font-weight:400;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;color:#ddd}
-  .cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
-  .btn{text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;background:var(--acc);color:#fff}
-  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
-  nav.jump{display:flex;flex-wrap:wrap;gap:16px;margin-top:26px;font-size:14px;color:var(--mute)}
-  nav.jump a{text-decoration:none;border-bottom:1px solid #333}
-  section{padding:40px 0}
-  h2{font-size:28px;font-weight:800;margin-bottom:6px}
-  .sub{color:var(--mute);margin-bottom:22px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .frame{position:relative;width:100%;aspect-ratio:16/9;background:#000}
-  .frame.v{aspect-ratio:9/16}
-  .frame iframe,.frame video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
-  .meta{padding:16px 18px 18px}
-  .meta h3{font-size:18px;font-weight:600}
-  .meta p{color:var(--mute);font-size:15px;margin-top:4px}
-  .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-  .pills i{font-style:normal;font-size:12px;color:var(--acc2);background:#1f1712;border-radius:6px;padding:3px 8px}
-  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-  .shorts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .feature .meta{padding:22px 24px 24px}
-  .feature .meta h3{font-size:22px}
-  .pod{display:grid;grid-template-columns:minmax(240px,340px) 1fr;align-items:center}
-  .pod .meta{padding:24px 28px}
-  .pod .meta h3{font-size:22px}
-  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .skills div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-  .skills h4{font-size:16px;margin-bottom:6px}
-  .skills p{color:var(--mute);font-size:14px}
-  footer{border-top:1px solid var(--line);padding:36px 0 60px;margin-top:20px;color:var(--mute)}
-  footer a{color:var(--txt)}
-  
-  @media (max-width:820px){.grid2,.skills,.pod{grid-template-columns:1fr}.shorts{grid-template-columns:1fr;max-width:380px;margin:0 auto}header{padding-top:48px}}
-</style>
+<link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="tag">Video Editing Portfolio</div>
-    <h1>Alexander Matkovsky<br><span>Video Editor &amp; Content Creator</span></h1>
-    <p class="lead">I edit podcasts, interviews, commercials, and short-form content, and work with green-screen footage. I filmed and edited interviews, explainers, and social clips for the IDF Spokesperson’s Unit. I’ve been editing freelance since 2025.</p>
-    <div class="chips"><b>Premiere Pro</b><b>After Effects</b><b>Styled captions</b><b>Motion graphics</b><b>Green screen &amp; compositing</b><b>Color</b><b>Audio cleanup &amp; sync</b><b>AI-assisted workflows</b></div>
-    <div class="cta">
-      <a class="btn" href="#podcast">View selected work</a>
-      <a class="btn ghost" href="mailto:sasha.matkovsky@gmail.com">sasha.matkovsky@gmail.com</a>
+    <div class="intro">
+      <div>
+        <div class="tag">Video Editing Portfolio</div>
+        <h1>Alexander Matkovsky<br><span>Video Editor &amp; Content Creator</span></h1>
+      </div>
+      <div>
+        <p class="lead">I’ve been editing films and short-form video as a freelancer since 2025. Before that, I filmed and edited interviews and explainers for the IDF Spokesperson’s Unit.</p>
+        <div class="cta">
+          <a class="btn" href="#films">View selected work</a>
+          <a class="contact" dir="ltr" href="mailto:sasha.matkovsky@gmail.com">sasha.matkovsky@gmail.com</a>
+        </div>
+      </div>
     </div>
-    <nav class="jump"><a href="#podcast">Podcasts</a><a href="#long">Long-form</a><a href="#ads">Commercials</a><a href="#green">Green screen</a><a href="#shorts">Shorts</a><a href="he.html" lang="he" hreflang="he">עברית</a></nav>
+    <nav class="jump" aria-label="Portfolio sections"><a href="#films">Films</a><a href="#podcast">Podcasts</a><a href="#long">Long-form</a><a href="#ads">Commercials</a><a href="#green">Green screen</a><a href="#motion">Motion graphics</a><a href="#shorts">Shorts</a><a href="he.html" lang="he" hreflang="he">עברית</a></nav>
   </div>
 </header>
 
 <main class="wrap">
+  <section id="films">
+    <h2>Selected films</h2>
+    <div class="film-grid">
+      <article class="card premiere" id="every-day-since">
+        <div class="frame">
+          <iframe loading="lazy" src="https://drive.google.com/file/d/1b8i5R6OZw1KJozcX5bqUFOhR_KPJtBm0/preview" title="Every Day Since — Justin and Lindsay’s wedding film" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <a class="mobile-film" href="https://drive.google.com/file/d/1b8i5R6OZw1KJozcX5bqUFOhR_KPJtBm0/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Watch Every Day Since on Google Drive (opens in a new tab)">
+            <img src="media/every-day-since.jpg" width="1024" height="576" alt="">
+            <span>Watch film</span>
+          </a>
+        </div>
+        <div class="meta">
+          <div class="project-type">Wedding film · 4K<time datetime="PT5M33S">05:33</time></div>
+          <h3><bdi lang="en">Every Day Since</bdi></h3>
+          <p>It opens with a joke about brushing teeth. I cut between vows, toasts and the drums of the lion dance, saving Lindsay’s side of their first anniversary story for the final moments.</p>
+          <a class="film-link" href="https://drive.google.com/file/d/1b8i5R6OZw1KJozcX5bqUFOhR_KPJtBm0/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Watch on Google Drive <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="one-missing-line">
+        <div class="frame">
+          <video aria-label="One Missing Line" src="media/one-missing-line.mp4" poster="media/one-missing-line.jpg" controls playsinline preload="none">
+            <track kind="captions" label="English" src="media/one-missing-line.en.vtt" srclang="en">
+            <track kind="captions" label="עברית" src="media/one-missing-line.he.vtt" srclang="he">
+            <a href="media/one-missing-line.mp4">Watch One Missing Line</a>
+          </video>
+        </div>
+        <div class="meta">
+          <div class="project-type">3D installation study<time datetime="PT60S">01:00</time></div>
+          <h3><bdi lang="en">One Missing Line</bdi></h3>
+          <p>I directed this concept film for <cite>The Credits Are Ours</cite>, Andrew Ahachinsky’s participatory artwork. As 31 chairs turn, their light trails form a single fingerprint. The room was animated and rendered in Blender with AI-assisted scripting and sound design.</p>
+        </div>
+      </article>
+      <article class="card" id="the-photograph">
+        <div class="frame">
+          <video aria-label="The Photograph" src="media/the-photograph.mp4" poster="media/the-photograph.jpg" controls playsinline preload="none">
+            <track kind="captions" label="English" src="media/the-photograph.en.vtt" srclang="en">
+            <track kind="captions" label="עברית" src="media/the-photograph.he.vtt" srclang="he">
+            <a href="media/the-photograph.mp4">Watch The Photograph</a>
+          </video>
+        </div>
+        <div class="meta">
+          <div class="project-type">Compositing<time datetime="PT10S">00:10</time></div>
+          <h3><bdi lang="en">The Photograph</bdi></h3>
+          <p>I placed a photographer shot against green screen into an AI-generated coastal scene. The shutter click cuts to a print of the view through his lens. Live-action footage by KinoMaster, licensed through Envato.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section id="podcast">
     <h2>Podcast clips for social</h2>
     <p class="sub">A two-camera podcast recording cut into a 60-second vertical reel.</p>
     <div class="card pod">
-      <div class="frame v"><video src="media/ic-reel.mp4" poster="media/ic-reel.jpg" controls playsinline preload="metadata"></video></div>
+      <div class="frame v"><video src="media/ic-reel.mp4" poster="media/ic-reel.jpg" controls playsinline preload="none" aria-label="Two-camera podcast reel"></video></div>
       <div class="meta">
         <h3>Two-camera podcast reel</h3>
         <p>An editing test for Infinite Creatives using the studio’s brand guidelines. I cut between both cameras, tightened pauses while preserving the dialogue, and added word-timed After Effects animation, highlighted captions, color grading, music, and a final audio mix.</p>
@@ -125,6 +133,61 @@
     </div>
   </section>
 
+  <section id="motion">
+    <h2>Motion graphics</h2>
+    <p class="sub">Short studies in illustration, typography and interface animation.</p>
+    <div class="shorts">
+      <article class="card" id="alder-yard">
+        <div class="frame v">
+          <video aria-label="Alder &amp; Yard" src="media/alder-yard.mp4" poster="media/alder-yard.jpg" controls playsinline preload="none">
+            <a href="media/alder-yard.mp4">Watch Alder &amp; Yard</a>
+          </video>
+        </div>
+        <div class="meta">
+          <div class="project-type">Design explainer<time datetime="PT12S">00:12</time></div>
+          <h3><bdi lang="en">Alder &amp; Yard</bdi></h3>
+          <p>An animated garden plan traces the walk from the deck to the door and maps the afternoon shade.</p>
+        </div>
+      </article>
+      <article class="card" id="roast-whisk-spoon">
+        <div class="frame v">
+          <video aria-label="Roast, Whisk, Spoon" src="media/roast-whisk-spoon.mp4" poster="media/roast-whisk-spoon.jpg" controls playsinline preload="none">
+            <a href="media/roast-whisk-spoon.mp4">Watch Roast, Whisk, Spoon</a>
+          </video>
+        </div>
+        <div class="meta">
+          <div class="project-type">Recipe titles<time datetime="PT6S">00:06</time></div>
+          <h3><bdi lang="en">Roast, Whisk, Spoon</bdi></h3>
+          <p>Three illustrated recipe cards, each timed to one step.</p>
+        </div>
+      </article>
+      <article class="card" id="autocaptions">
+        <div class="frame v">
+          <video aria-label="Auto-captions" src="media/autocaptions.mp4" poster="media/autocaptions.jpg" controls playsinline preload="none">
+            <a href="media/autocaptions.mp4">Watch Auto-captions</a>
+          </video>
+        </div>
+        <div class="meta">
+          <div class="project-type">Caption automation<time datetime="PT20S">00:20</time></div>
+          <h3><bdi lang="en">Auto-captions</bdi></h3>
+          <p>A waveform and timed captions from a tool I built with Python, Whisper and FFmpeg.</p>
+        </div>
+      </article>
+    </div>
+      <article class="card study" id="request-intake">
+        <div class="frame">
+          <video aria-label="Request Intake" src="media/request-intake.mp4" poster="media/request-intake.jpg" controls playsinline preload="none">
+            <a href="media/request-intake.mp4">Watch Request Intake</a>
+          </video>
+        </div>
+        <div class="meta">
+          <div class="project-type">Interface animation<time datetime="PT6S">00:06</time></div>
+          <h3><bdi lang="en">Request Intake</bdi></h3>
+          <p>A short interaction showing a request move from draft to submission and confirmation.</p>
+        </div>
+      </article>
+  </section>
+
   <section id="shorts">
     <h2>Social shorts</h2>
     <p class="sub">Vertical cuts with opening hooks and word-timed captions, including edits for CS2IL, my Counter-Strike channel.</p>
@@ -137,10 +200,11 @@
 
   <section>
     <h2>Editing skills</h2>
+    <div class="chips"><b>Premiere Pro</b><b>After Effects</b><b>Styled captions</b><b>Motion graphics</b><b>Green screen &amp; compositing</b><b>Color</b><b>Audio cleanup &amp; sync</b><b>AI-assisted workflows</b></div>
     <div class="skills">
-      <div><h4>Podcasts and interviews</h4><p>Camera and audio sync, pacing, noise cleanup, and cutting full episodes into social clips.</p></div>
-      <div><h4>Captions and motion graphics</h4><p>Word-timed captions, kinetic typography, lower thirds, and After Effects animation.</p></div>
-      <div><h4>AI-assisted editing</h4><p>I use Whisper for transcription and AI-assisted tools for audio cleanup.</p></div>
+      <div><h3>Podcasts and interviews</h3><p>Camera and audio sync, pacing, noise cleanup, and cutting full episodes into social clips.</p></div>
+      <div><h3>Captions and motion graphics</h3><p>Word-timed captions, kinetic typography, lower thirds, and After Effects animation.</p></div>
+      <div><h3>AI-assisted editing</h3><p>I use Whisper for transcription and AI-assisted tools for audio cleanup.</p></div>
     </div>
   </section>
 </main>
