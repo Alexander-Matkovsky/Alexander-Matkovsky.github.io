@@ -10,7 +10,12 @@ for (const poster of document.querySelectorAll('.poster')) {
     // Keep play() in the tap handler for iOS. Only load the selected film.
     if (matchMedia('(max-width: 820px)').matches) video.src = poster.href;
     poster.setAttribute('aria-busy', 'true');
-    const timeout = setTimeout(fallback, 15000);
+    // A slow cellular connection can still succeed while the direct link is visible.
+    const timeout = setTimeout(showLink, 8000);
+    function showLink() {
+      poster.removeAttribute('aria-busy');
+      poster.dataset.open = document.documentElement.lang === 'he' ? 'פתיחה בנפרד ↗' : 'Open video directly ↗';
+    }
     function fallback() {
       if (!video.isConnected) return;
       clearTimeout(timeout);
@@ -18,8 +23,7 @@ for (const poster of document.querySelectorAll('.poster')) {
       video.pause();
       video.remove();
       poster.hidden = false;
-      poster.removeAttribute('aria-busy');
-      poster.dataset.open = document.documentElement.lang === 'he' ? 'פתיחה בנפרד ↗' : 'Open video directly ↗';
+      showLink();
       if (focused) poster.focus({preventScroll: true});
     }
 
