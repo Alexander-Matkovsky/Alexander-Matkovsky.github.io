@@ -11,7 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="portfolio.css?v=2">
+<script defer src="player.js"></script>
 </head>
 <body>
 <header>
@@ -39,45 +40,60 @@
     <div class="film-grid">
       <article class="card premiere" id="battle-of-kyiv">
         <div class="frame">
-          <video aria-label="Battle of Kyiv — Day Six" src="media/battle-of-kyiv.mp4" poster="media/battle-of-kyiv.jpg" controls playsinline preload="none">
-            <track kind="captions" label="English" src="media/battle-of-kyiv.en.vtt" srclang="en">
-            <track kind="captions" label="עברית" src="media/battle-of-kyiv.he.vtt" srclang="he">
-            <a href="media/battle-of-kyiv.mp4">Watch Battle of Kyiv — Day Six</a>
-          </video>
+          <a class="poster" href="media/battle-of-kyiv-mobile.mp4" aria-label="Play Battle of Kyiv — Day Six">
+            <img src="media/battle-of-kyiv.jpg" alt="">
+          </a>
+          <template>
+            <video aria-label="Battle of Kyiv — Day Six" src="media/battle-of-kyiv.mp4" controls playsinline>
+              <track kind="captions" label="English" src="media/battle-of-kyiv.en.vtt" srclang="en">
+              <track kind="captions" label="עברית" src="media/battle-of-kyiv.he.vtt" srclang="he">
+            </video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">Game cinematic concept<time datetime="PT72S">01:12</time></div>
           <h3>Battle of Kyiv <span class="film-subtitle">Day Six</span></h3>
           <p>I cut archival footage against animated terrain maps and composed a piano theme that returns when Kyiv answers a fictional radio call. The final cut matches the Independence Monument’s raised arms to the Y in the title.</p>
+          <a class="film-link direct" href="media/battle-of-kyiv-mobile.mp4" aria-label="Open video directly · Battle of Kyiv — Day Six" target="_blank" rel="noopener">Open video directly <span aria-hidden="true">↗</span></a>
           <a class="film-link" href="media/battle-of-kyiv-credits.pdf">Timecoded sources and credits (PDF)</a>
         </div>
       </article>
       <article class="card premiere" id="every-day-since">
         <div class="frame">
-          <video aria-label="Every Day Since — Justin and Lindsay’s wedding film" src="media/every-day-since.mp4" poster="media/every-day-since.jpg" controls controlslist="nodownload" playsinline preload="none">
-            <track kind="captions" label="English" src="media/every-day-since.en.vtt" srclang="en">
-            <a href="https://drive.google.com/file/d/1b8i5R6OZw1KJozcX5bqUFOhR_KPJtBm0/view?usp=drivesdk">Watch Every Day Since on Google Drive</a>
-          </video>
+          <a class="poster" href="media/every-day-since-mobile.mp4" aria-label="Play Every Day Since — Justin and Lindsay’s wedding film">
+            <img src="media/every-day-since.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video aria-label="Every Day Since — Justin and Lindsay’s wedding film" src="media/every-day-since.mp4" controls controlslist="nodownload" playsinline>
+              <track kind="captions" label="English" src="media/every-day-since.en.vtt" srclang="en">
+            </video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">Wedding film<time datetime="PT5M33S">05:33</time></div>
           <h3><bdi lang="en">Every Day Since</bdi></h3>
           <p>It opens with a joke about brushing teeth. I cut between vows, toasts and the drums of the lion dance, saving Lindsay’s side of their first anniversary story for the final moments.</p>
+          <a class="film-link direct" href="media/every-day-since-mobile.mp4" aria-label="Open video directly · Every Day Since — Justin and Lindsay’s wedding film" target="_blank" rel="noopener">Open video directly <span aria-hidden="true">↗</span></a>
           <a class="film-link" href="https://drive.google.com/file/d/1b8i5R6OZw1KJozcX5bqUFOhR_KPJtBm0/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Watch in 4K on Google Drive <span aria-hidden="true">↗</span></a>
         </div>
       </article>
       <article class="card premiere" id="one-missing-line">
         <div class="frame">
-          <video aria-label="One Missing Line" src="media/one-missing-line.mp4" poster="media/one-missing-line.jpg" controls playsinline preload="none">
-            <track kind="captions" label="English" src="media/one-missing-line.en.vtt" srclang="en">
-            <track kind="captions" label="עברית" src="media/one-missing-line.he.vtt" srclang="he">
-            <a href="media/one-missing-line.mp4">Watch One Missing Line</a>
-          </video>
+          <a class="poster" href="media/one-missing-line-mobile.mp4" aria-label="Play One Missing Line">
+            <img src="media/one-missing-line.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video aria-label="One Missing Line" src="media/one-missing-line.mp4" controls playsinline>
+              <track kind="captions" label="English" src="media/one-missing-line.en.vtt" srclang="en">
+              <track kind="captions" label="עברית" src="media/one-missing-line.he.vtt" srclang="he">
+            </video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">3D installation study<time datetime="PT60S">01:00</time></div>
           <h3><bdi lang="en">One Missing Line</bdi></h3>
           <p>I directed this concept film for <cite>The Credits Are Ours</cite>, Andrew Ahachinsky’s participatory artwork. As 31 chairs turn, their light trails form a single fingerprint. The room was animated and rendered in Blender with AI-assisted scripting and sound design.</p>
+          <a class="film-link direct" href="media/one-missing-line-mobile.mp4" aria-label="Open video directly · One Missing Line" target="_blank" rel="noopener">Open video directly <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     </div>
@@ -87,7 +103,14 @@
     <h2>Podcast clips for social</h2>
     <p class="sub">A two-camera podcast recording cut into a 60-second vertical reel.</p>
     <div class="card pod">
-      <div class="frame v"><video src="media/ic-reel.mp4" poster="media/ic-reel.jpg" controls playsinline preload="none" aria-label="Two-camera podcast reel"></video></div>
+      <div class="frame v">
+          <a class="poster" href="media/ic-reel.mp4" aria-label="Play Two-camera podcast reel">
+            <img src="media/ic-reel.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video src="media/ic-reel.mp4" controls playsinline aria-label="Two-camera podcast reel"></video>
+          </template>
+        </div>
       <div class="meta">
         <h3>Two-camera podcast reel</h3>
         <p>An editing test for Infinite Creatives using the studio’s brand guidelines. I cut between both cameras, tightened pauses while preserving the dialogue, and added word-timed After Effects animation, highlighted captions, color grading, music, and a final audio mix.</p>
@@ -141,9 +164,12 @@
     <div class="shorts">
       <article class="card" id="alder-yard">
         <div class="frame v">
-          <video aria-label="Alder &amp; Yard" src="media/alder-yard.mp4" poster="media/alder-yard.jpg" controls playsinline preload="none">
-            <a href="media/alder-yard.mp4">Watch Alder &amp; Yard</a>
-          </video>
+          <a class="poster" href="media/alder-yard.mp4" aria-label="Play Alder &amp; Yard">
+            <img src="media/alder-yard.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video aria-label="Alder &amp; Yard" src="media/alder-yard.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">Design explainer<time datetime="PT12S">00:12</time></div>
@@ -153,9 +179,12 @@
       </article>
       <article class="card" id="roast-whisk-spoon">
         <div class="frame v">
-          <video aria-label="Roast, Whisk, Spoon" src="media/roast-whisk-spoon.mp4" poster="media/roast-whisk-spoon.jpg" controls playsinline preload="none">
-            <a href="media/roast-whisk-spoon.mp4">Watch Roast, Whisk, Spoon</a>
-          </video>
+          <a class="poster" href="media/roast-whisk-spoon.mp4" aria-label="Play Roast, Whisk, Spoon">
+            <img src="media/roast-whisk-spoon.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video aria-label="Roast, Whisk, Spoon" src="media/roast-whisk-spoon.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">Recipe titles<time datetime="PT6S">00:06</time></div>
@@ -165,9 +194,12 @@
       </article>
       <article class="card" id="autocaptions">
         <div class="frame v">
-          <video aria-label="Auto-captions" src="media/autocaptions.mp4" poster="media/autocaptions.jpg" controls playsinline preload="none">
-            <a href="media/autocaptions.mp4">Watch Auto-captions</a>
-          </video>
+          <a class="poster" href="media/autocaptions.mp4" aria-label="Play Auto-captions">
+            <img src="media/autocaptions.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video aria-label="Auto-captions" src="media/autocaptions.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">Caption automation<time datetime="PT20S">00:20</time></div>
@@ -178,9 +210,12 @@
     </div>
       <article class="card study" id="request-intake">
         <div class="frame">
-          <video aria-label="Request Intake" src="media/request-intake.mp4" poster="media/request-intake.jpg" controls playsinline preload="none">
-            <a href="media/request-intake.mp4">Watch Request Intake</a>
-          </video>
+          <a class="poster" href="media/request-intake.mp4" aria-label="Play Request Intake">
+            <img src="media/request-intake.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video aria-label="Request Intake" src="media/request-intake.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">Interface animation<time datetime="PT6S">00:06</time></div>

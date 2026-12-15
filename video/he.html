@@ -11,7 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="portfolio.css?v=2">
+<script defer src="player.js"></script>
 </head>
 <body>
 <header>
@@ -39,45 +40,60 @@
     <div class="film-grid">
       <article class="card premiere" id="battle-of-kyiv">
         <div class="frame">
-          <video aria-label="הקרב על קייב — היום השישי" src="media/battle-of-kyiv.mp4" poster="media/battle-of-kyiv.jpg" controls playsinline preload="none">
-            <track kind="captions" label="עברית" src="media/battle-of-kyiv.he.vtt" srclang="he">
-            <track kind="captions" label="English" src="media/battle-of-kyiv.en.vtt" srclang="en">
-            <a href="media/battle-of-kyiv.mp4">לצפייה בסרט הקרב על קייב — היום השישי</a>
-          </video>
+          <a class="poster" href="media/battle-of-kyiv-mobile.mp4" aria-label="הפעלת הסרטון הקרב על קייב — היום השישי">
+            <img src="media/battle-of-kyiv.jpg" alt="">
+          </a>
+          <template>
+            <video aria-label="הקרב על קייב — היום השישי" src="media/battle-of-kyiv.mp4" controls playsinline>
+              <track kind="captions" label="עברית" src="media/battle-of-kyiv.he.vtt" srclang="he">
+              <track kind="captions" label="English" src="media/battle-of-kyiv.en.vtt" srclang="en">
+            </video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">סרטון פתיחה למשחק<time datetime="PT72S">01:12</time></div>
           <h3>הקרב על קייב <span class="film-subtitle">היום השישי</span></h3>
           <p>ערכתי צילומי ארכיון לצד מפות תבליט מונפשות והלחנתי מנגינת פסנתר שחוזרת כשקייב עונה לקריאת קשר בדיונית. במעבר האחרון, הידיים המורמות של אנדרטת העצמאות הופכות לאות <bdi lang="en">Y</bdi> בכותרת.</p>
+          <a class="film-link direct" href="media/battle-of-kyiv-mobile.mp4" aria-label="פתיחת הסרט בנפרד · הקרב על קייב — היום השישי" target="_blank" rel="noopener">פתיחת הסרט בנפרד <span aria-hidden="true">↗</span></a>
           <a class="film-link" href="media/battle-of-kyiv-credits.pdf" hreflang="en">מקורות וקרדיטים לפי קוד זמן (PDF באנגלית)</a>
         </div>
       </article>
       <article class="card premiere" id="every-day-since">
         <div class="frame">
-          <video aria-label="סרט החתונה של ג׳סטין ולינדזי — Every Day Since" src="media/every-day-since.mp4" poster="media/every-day-since.jpg" controls controlslist="nodownload" playsinline preload="none">
-            <track kind="captions" label="English" src="media/every-day-since.en.vtt" srclang="en">
-            <a href="https://drive.google.com/file/d/1b8i5R6OZw1KJozcX5bqUFOhR_KPJtBm0/view?usp=drivesdk">לצפייה בסרט ב־Google Drive</a>
-          </video>
+          <a class="poster" href="media/every-day-since-mobile.mp4" aria-label="הפעלת הסרטון סרט החתונה של ג׳סטין ולינדזי — Every Day Since">
+            <img src="media/every-day-since.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video aria-label="סרט החתונה של ג׳סטין ולינדזי — Every Day Since" src="media/every-day-since.mp4" controls controlslist="nodownload" playsinline>
+              <track kind="captions" label="English" src="media/every-day-since.en.vtt" srclang="en">
+            </video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">סרט חתונה<time datetime="PT5M33S">05:33</time></div>
           <h3><bdi lang="en">Every Day Since</bdi></h3>
           <p>הסרט נפתח בבדיחה קטנה על צחצוח שיניים. חיברתי בין הנדרים, הברכות והתופים של ריקוד האריה, ואת הצד של לינדזי בסיפור על יום השנה הראשון שלהם שמרתי לסוף.</p>
+          <a class="film-link direct" href="media/every-day-since-mobile.mp4" aria-label="פתיחת הסרט בנפרד · סרט החתונה של ג׳סטין ולינדזי — Every Day Since" target="_blank" rel="noopener">פתיחת הסרט בנפרד <span aria-hidden="true">↗</span></a>
           <a class="film-link" href="https://drive.google.com/file/d/1b8i5R6OZw1KJozcX5bqUFOhR_KPJtBm0/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">לצפייה ב־4K ב־Google Drive <span aria-hidden="true">↗</span></a>
         </div>
       </article>
       <article class="card premiere" id="one-missing-line">
         <div class="frame">
-          <video lang="en" aria-label="One Missing Line" src="media/one-missing-line.mp4" poster="media/one-missing-line.jpg" controls playsinline preload="none">
-            <track kind="captions" label="English" src="media/one-missing-line.en.vtt" srclang="en">
-            <track kind="captions" label="עברית" src="media/one-missing-line.he.vtt" srclang="he">
-            <a href="media/one-missing-line.mp4">צפייה בסרטון One Missing Line</a>
-          </video>
+          <a class="poster" href="media/one-missing-line-mobile.mp4" aria-label="הפעלת הסרטון One Missing Line">
+            <img src="media/one-missing-line.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video lang="en" aria-label="One Missing Line" src="media/one-missing-line.mp4" controls playsinline>
+              <track kind="captions" label="English" src="media/one-missing-line.en.vtt" srclang="en">
+              <track kind="captions" label="עברית" src="media/one-missing-line.he.vtt" srclang="he">
+            </video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">הדמיית מיצב בתלת־ממד<time datetime="PT60S">01:00</time></div>
           <h3><bdi lang="en">One Missing Line</bdi></h3>
           <p>ביימתי סרט קונספט ליצירה המשתפת <bdi lang="en">The Credits Are Ours</bdi> של <bdi lang="en">Andrew Ahachinsky</bdi>. כש־31 הכיסאות מסתובבים, שבילי האור שלהם יוצרים טביעת אצבע אחת. האנימציה והרינדור נעשו בבלנדר, עם סיוע של כלי AI בכתיבת הקוד ובעיצוב הסאונד.</p>
+          <a class="film-link direct" href="media/one-missing-line-mobile.mp4" aria-label="פתיחת הסרט בנפרד · One Missing Line" target="_blank" rel="noopener">פתיחת הסרט בנפרד <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     </div>
@@ -87,7 +103,14 @@
     <h2>פודקאסט לסושיאל</h2>
     <p class="sub">מהקלטת פודקאסט בשתי מצלמות לריל אנכי של 60 שניות.</p>
     <div class="card pod">
-      <div class="frame v"><video src="media/ic-reel.mp4" poster="media/ic-reel.jpg" controls playsinline preload="none" aria-label="ריל מפודקאסט בשתי מצלמות"></video></div>
+      <div class="frame v">
+          <a class="poster" href="media/ic-reel.mp4" aria-label="הפעלת הסרטון ריל מפודקאסט בשתי מצלמות">
+            <img src="media/ic-reel.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video src="media/ic-reel.mp4" controls playsinline aria-label="ריל מפודקאסט בשתי מצלמות"></video>
+          </template>
+        </div>
       <div class="meta">
         <h3>ריל מפודקאסט בשתי מצלמות</h3>
         <p>מבחן עריכה לסטודיו התוכן Infinite Creatives, לפי ספר המותג שלהם: מעבר בין שתי הזוויות, הסרת כל ההפסקות בלי לחתוך מילה, אנימציות ב-After Effects על המילה, כתוביות עם הדגשת מילות מפתח, גריידינג, מוזיקה ומיקס.</p>
@@ -141,9 +164,12 @@
     <div class="shorts">
       <article class="card" id="alder-yard">
         <div class="frame v">
-          <video lang="en" aria-label="Alder &amp; Yard" src="media/alder-yard.mp4" poster="media/alder-yard.jpg" controls playsinline preload="none">
-            <a href="media/alder-yard.mp4">צפייה בסרטון Alder &amp; Yard</a>
-          </video>
+          <a class="poster" href="media/alder-yard.mp4" aria-label="הפעלת הסרטון Alder &amp; Yard">
+            <img src="media/alder-yard.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video lang="en" aria-label="Alder &amp; Yard" src="media/alder-yard.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">סרטון הסבר<time datetime="PT12S">00:12</time></div>
@@ -153,9 +179,12 @@
       </article>
       <article class="card" id="roast-whisk-spoon">
         <div class="frame v">
-          <video lang="en" aria-label="Roast, Whisk, Spoon" src="media/roast-whisk-spoon.mp4" poster="media/roast-whisk-spoon.jpg" controls playsinline preload="none">
-            <a href="media/roast-whisk-spoon.mp4">צפייה בסרטון Roast, Whisk, Spoon</a>
-          </video>
+          <a class="poster" href="media/roast-whisk-spoon.mp4" aria-label="הפעלת הסרטון Roast, Whisk, Spoon">
+            <img src="media/roast-whisk-spoon.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video lang="en" aria-label="Roast, Whisk, Spoon" src="media/roast-whisk-spoon.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">כותרות למתכון<time datetime="PT6S">00:06</time></div>
@@ -165,9 +194,12 @@
       </article>
       <article class="card" id="autocaptions">
         <div class="frame v">
-          <video lang="en" aria-label="Auto-captions" src="media/autocaptions.mp4" poster="media/autocaptions.jpg" controls playsinline preload="none">
-            <a href="media/autocaptions.mp4">צפייה בסרטון Auto-captions</a>
-          </video>
+          <a class="poster" href="media/autocaptions.mp4" aria-label="הפעלת הסרטון Auto-captions">
+            <img src="media/autocaptions.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video lang="en" aria-label="Auto-captions" src="media/autocaptions.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">כתוביות אוטומטיות<time datetime="PT20S">00:20</time></div>
@@ -178,9 +210,12 @@
     </div>
       <article class="card study" id="request-intake">
         <div class="frame">
-          <video lang="en" aria-label="Request Intake" src="media/request-intake.mp4" poster="media/request-intake.jpg" controls playsinline preload="none">
-            <a href="media/request-intake.mp4">צפייה בסרטון Request Intake</a>
-          </video>
+          <a class="poster" href="media/request-intake.mp4" aria-label="הפעלת הסרטון Request Intake">
+            <img src="media/request-intake.jpg" alt="" loading="lazy">
+          </a>
+          <template>
+            <video lang="en" aria-label="Request Intake" src="media/request-intake.mp4" controls playsinline></video>
+          </template>
         </div>
         <div class="meta">
           <div class="project-type">הנפשת ממשק<time datetime="PT6S">00:06</time></div>
