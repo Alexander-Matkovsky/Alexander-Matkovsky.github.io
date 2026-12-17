@@ -1,0 +1,15 @@
+CIMARRON, COLORADO
+The point marks the community of Cimarron at 38.4425° N, 107.5567° W. It does not identify any private property. This is a regional geographic illustration. Relief is exaggerated 1.76× with cool cinematic shading. The aerial imagery does not represent weather or conditions on the day of the incident.
+
+Map credit for the accompanying video description
+
+USDA, USGS The National Map, Orthoimagery
+https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer
+
+Mapzen Terrain Tiles, accessed 17 December 2026 via AWS Open Data
+https://registry.opendata.aws/terrain-tiles/
+United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Reference for town coordinates
+https://en.wikipedia.org/wiki/List_of_populated_places_in_Colorado_by_county:_M–Z
